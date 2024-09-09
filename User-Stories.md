@@ -1,0 +1,24 @@
+Account Management eMar-101
+As a customer I want to be able to save things that I’ve done in the past such as seeing my items in checkout or see things recommended to me based on other things I like so I don’t have to start over every time I go on the site.
+
+Main Product Display eMar-102
+As an administrator it’s important that everyone is able to see the specifics of the items so we can make sure everything is correct to lessen the likelihood of returns or refunds and bad reviews
+
+Product Sort and Search eMar-103
+As a customer, I want to be able to compare similar products and have flexibility in my shopping experience. It’s important to me to be able to view my pricing options and limit what I’m shown based on my choosing. Or, if I already have a product in mind, it is necessary to search for that product to save time.
+
+Individual Product Display eMar-104
+As a customer, I would like to see a list of images of products that are available along with their price, review, and the brand.
+As a seller, I want to be able to title, describe, and add images to my product.
+
+Shopping Cart eMar-105
+As a customer, I want to be able to add, remove, and check out items in my shopping cart.
+As a customer, I need to see my items, subtotal, fees, and the total. To check out, I need to be able to type my credit card information.
+
+Purchases and Payment eMar-106 
+As a customer, I would like to view my purchases and to be able to save a form of payment for future purchases.
+
+Returns and Recent Orders eMar-107
+As a customer, if my item is damaged I would like to be able to return it.
+As a customer, I would like to be able to see my recent orders to see past items that would like to purchase again.
+
