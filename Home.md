@@ -1,1 +1,1 @@
-Welcome to the Intro_SE_WebApp_Group1 wiki!
+This is our Team Wiki which will contain minutes from our team meetings reoccurring at 3:30-4:20 every Monday
