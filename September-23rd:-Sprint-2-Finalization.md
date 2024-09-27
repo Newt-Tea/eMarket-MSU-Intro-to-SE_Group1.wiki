@@ -2,5 +2,5 @@ Today we met and discussed the changes to the diagram requirements and how we wo
 <br>
 Hudson: Account Management & Class Overview Diagram<br>
 Jerimiah: <br>
-Andrea:<br>
+Andrea: Shopping cart & Class diagram <br>
 Matthew:<br>
