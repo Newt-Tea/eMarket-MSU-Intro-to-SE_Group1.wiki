@@ -1,10 +1,11 @@
 Account Management eMar-101
 As a customer I need to see my shopping cart. After completing a checkout, I want to be able to return specific products in my order history. 
 As a seller, I want to add and remove products to the market.
+As an administrator, I need to approve or deny new user accounts after the user registers.
 
 Main Product Display eMar-102
 As an administrator it’s important that everyone is able to see the specifics of the items so we can make sure everything is correct to lessen the likelihood of returns or refunds. 
-As an administrator, it's important to be able to remove products that are inappropriate or illegal.
+As an administrator, it's important to be able to remove products that don't align with our values.
 
 Product Sort and Search eMar-103
 As a customer, I want to be able to compare similar products and have flexibility in my shopping experience. It’s important to me to be able to view my pricing options and limit what I’m shown based on my choosing. Or, if I already have a product in mind, it is necessary to search for that product to save time.
